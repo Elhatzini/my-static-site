@@ -1,0 +1,26 @@
+
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <title>Αυτόματο Backup με rsync και cron</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <article>
+        <h1>🧰 Αυτόματο Backup με rsync και cron</h1>
+        <p><em>Δημοσιεύτηκε: 5 Αυγούστου 2025</em></p>
+
+        <h2>Το script</h2>
+        <pre><code>#!/bin/bash
+rsync -avh --delete /home/user/Documents/ /mnt/backup/Documents/</code></pre>
+
+        <h2>Προγραμματισμός με cron</h2>
+        <pre><code>0 2 * * * /home/user/scripts/backup.sh</code></pre>
+
+        <p>Το cron αυτό εκτελεί backup κάθε βράδυ στις 02:00.</p>
+
+        <a href="../index.html">🔙 Πίσω στην αρχική</a>
+    </article>
+</body>
+</html>
